@@ -1,3 +1,4 @@
+// como debe lucir las Movies de mi app //
 class Movie {
   final bool adult;
   final String backdropPath;

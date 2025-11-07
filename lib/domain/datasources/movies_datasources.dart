@@ -5,4 +5,7 @@ abstract class MoviesDatasources {
   // definir los metodos que se ven a poder llamar para acceder a los origenes de datos
 
   Future<List<Movie>> getNowPlaying({int page = 1});
+  Future<List<Movie>> getPopular({int page = 1});
+  Future<List<Movie>> getUpcoming({int page = 1});
+  Future<List<Movie>> getTopRated({int page = 1});
 }
